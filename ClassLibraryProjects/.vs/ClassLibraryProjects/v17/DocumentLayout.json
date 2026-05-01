@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DDF8906-8F3E-4683-89E9-04AED5DCCE01}|StringLibraryTest\\StringLibraryTest.csproj|d:\\university\\4-\u043A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\classlibraryprojects\\stringlibrarytest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DDF8906-8F3E-4683-89E9-04AED5DCCE01}|StringLibraryTest\\StringLibraryTest.csproj|solutionrelative:stringlibrarytest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6768C3-E9D9-47DF-8010-579AE8D0F9E9}|ShowCase\\ShowCase.csproj|d:\\university\\4-\u043A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\classlibraryprojects\\showcase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC6768C3-E9D9-47DF-8010-579AE8D0F9E9}|ShowCase\\ShowCase.csproj|solutionrelative:showcase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE62066-B79F-4C53-ABE2-674806E964E3}|StringLibrary\\StringLibrary.csproj|d:\\university\\4-\u043A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\classlibraryprojects\\stringlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE62066-B79F-4C53-ABE2-674806E964E3}|StringLibrary\\StringLibrary.csproj|solutionrelative:stringlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\StringLibraryTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "StringLibraryTest\\UnitTest1.cs",
+              "ToolTip": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\StringLibraryTest\\UnitTest1.cs",
+              "RelativeToolTip": "StringLibraryTest\\UnitTest1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T16:46:54.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\ShowCase\\Program.cs",
+              "RelativeDocumentMoniker": "ShowCase\\Program.cs",
+              "ToolTip": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\ShowCase\\Program.cs",
+              "RelativeToolTip": "ShowCase\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T16:40:49.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\StringLibrary\\Class1.cs",
+              "RelativeDocumentMoniker": "StringLibrary\\Class1.cs",
+              "ToolTip": "D:\\University\\4-\u041A\u0443\u0440\u0441\\8-\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u0440\u043E\u0441-\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\ClassLibraryProjects\\StringLibrary\\Class1.cs",
+              "RelativeToolTip": "StringLibrary\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T16:37:21.556Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
